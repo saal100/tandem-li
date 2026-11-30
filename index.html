@@ -439,6 +439,10 @@ details.legacy[open] summary{margin-bottom:12px}
 .opt-card:hover{background:var(--yl)}
 .opt-t{font-weight:700;font-size:var(--fs-sm)}
 .opt-d{font-size:var(--fs-xs);color:var(--ink2);line-height:1.45;font-weight:400}
+.title-remind-msg{margin:8px 0 0;font-size:var(--fs-sm);font-weight:700;color:#B3261E}
+.title-remind.shake{animation:tlShake .45s ease}
+@keyframes tlShake{0%,100%{transform:translateX(0)}20%{transform:translateX(-8px)}40%{transform:translateX(7px)}60%{transform:translateX(-5px)}80%{transform:translateX(3px)}}
+@media (prefers-reduced-motion:reduce){.title-remind.shake{animation:none}}
 .title-remind{border:var(--line);background:var(--yl);border-radius:var(--r);padding:14px 16px;margin-bottom:14px}
 .title-remind label{display:block;font-weight:700;font-size:var(--fs-sm);margin-bottom:8px}
 .title-remind input{width:100%;box-sizing:border-box;font:inherit;font-size:var(--fs-sm);padding:10px 12px;border:var(--line);border-radius:10px;background:#fff}
@@ -1091,6 +1095,7 @@ function setupHTML(){
         ${S.setName.trim()?'':`<div class="title-remind" id="titleRemind">
           <label for="sNameRemind">Dein Tandemli hat noch keinen Titel.</label>
           <input type="text" id="sNameRemind" placeholder="z. B. Congiuntivo presente" autocomplete="off">
+          <p class="title-remind-msg" id="titleRemindMsg" role="alert" hidden>Bitte gib deinem Tandemli zuerst einen Titel.</p>
         </div>`}
         <button class="btn btn-ink btn-full" data-a="saveSet" ${c===0?'disabled':''}>⬇ Tandemli speichern</button>
         <p class="save-sub"><strong>Diese Datei teilst du mit deinen Lernenden.</strong><br>Damit kannst du dein Tandemli auch später weiterbearbeiten.</p>
@@ -1259,6 +1264,18 @@ function resultsHTML(){
 }
 
 // ══ EXCEL / EXPORT ══
+// Ohne Titel wird im Editor nichts gespeichert oder exportiert
+function needTitle(){
+  if(S.phase!=='setup'||(S.setName||'').trim())return false;
+  if(!document.getElementById('titleRemind'))re();
+  const tr=document.getElementById('titleRemind');if(!tr)return false;
+  tr.style.display='';
+  const m=document.getElementById('titleRemindMsg');if(m)m.hidden=false;
+  tr.classList.remove('shake');void tr.offsetWidth;tr.classList.add('shake');
+  tr.scrollIntoView({behavior:'smooth',block:'center'});
+  const i=document.getElementById('sNameRemind');if(i)setTimeout(()=>i.focus({preventScroll:true}),250);
+  return true;
+}
 function exportXlsx(){
   if(!S.pairs.length||typeof XLSX==='undefined')return;
   const ws=XLSX.utils.json_to_sheet(S.pairs.map(p=>({'Aufgabe':p.frage,'Musterlösung':p.loesung,'Coaching-Hinweis':p.hinweis||''})));
@@ -1436,7 +1453,7 @@ function bind(){
   if(nH)nH.oninput=e=>{if(S.editIdx===null)S.tmpH=e.target.value;};
   const aw=document.getElementById('anwInput');if(aw)aw.oninput=e=>{S.anweisung=e.target.value;saveData();};
   const sn=document.getElementById('sName');if(sn)sn.oninput=e=>{S.setName=e.target.value;saveData();document.title=S.setName?S.setName+' · Tandem.li':'Tandem.li';const tr=document.getElementById('titleRemind');if(tr)tr.style.display=S.setName.trim()?'none':'';};
-  const snr=document.getElementById('sNameRemind');if(snr)snr.oninput=e=>{S.setName=e.target.value;saveData();document.title=S.setName?S.setName+' · Tandem.li':'Tandem.li';const m=document.getElementById('sName');if(m)m.value=S.setName;};
+  const snr=document.getElementById('sNameRemind');if(snr)snr.oninput=e=>{S.setName=e.target.value;saveData();document.title=S.setName?S.setName+' · Tandem.li':'Tandem.li';const m=document.getElementById('sName');if(m)m.value=S.setName;const mm=document.getElementById('titleRemindMsg');if(mm&&S.setName.trim())mm.hidden=true;};
   const op=document.getElementById('openPlay');if(op)op.onchange=e=>{readSetFile(e.target.files[0],'play');e.target.value='';};
   const oe=document.getElementById('openEdit');if(oe)oe.onchange=e=>{readSetFile(e.target.files[0],'edit');e.target.value='';};
   const xi=document.getElementById('impXlsx');if(xi)xi.onchange=e=>{const f=e.target.files[0];if(f)importXlsx(f);e.target.value='';};
@@ -1474,7 +1491,7 @@ function act(e){
     case 'focusManual':{const h=document.getElementById('manualHead');h&&h.scrollIntoView({behavior:'smooth',block:'start'});setTimeout(()=>document.getElementById('nF')?.focus({preventScroll:true}),350);break;}
     case 'newSet':{if(!confirm(`Achtung: Titel, Anweisung und ${S.pairs.length===1?'die eine Aufgabe':'alle '+S.pairs.length+' Aufgaben'} in diesem Tandemli werden gelöscht.\n\nFalls du das Tandemli behalten willst: zuerst «Abbrechen» klicken und es unten mit «Tandemli speichern» sichern.\n\nWirklich alles löschen und neu beginnen?`))return;
       Object.assign(S,{pairs:[],setName:'',anweisung:'',editIdx:null,tmpF:'',tmpL:'',tmpH:''});saveData();re();break;}
-    case 'saveSet':saveSet();break;
+    case 'saveSet':if(needTitle())break;saveSet();break;
     case 'drawer':{S.drawer=S.drawer||{};S.drawer[el.dataset.k]=!S.drawer[el.dataset.k];re();break;}
     case 'faqHistory':{const sec=document.getElementById('sec-faq');if(!sec)break;sec.open=true;
       const q=[...sec.querySelectorAll('details')].find(d=>/Woher kommt das Tandem-Format/.test(d.querySelector('summary')?.textContent||''));
@@ -1494,8 +1511,8 @@ function act(e){
       const sh=document.getElementById('mailShown');if(sh)sh.textContent=a;location.href='mai'+'lto:'+a;break;}
     case 'tryExample':loadFromUrl('beispiele/'+el.dataset.file);break;
     case 'downloadApp':downloadApp();break;
-    case 'printBogen':printBogen();break;
-    case 'wordBogen':wordBogen();break;
+    case 'printBogen':if(needTitle())break;printBogen();break;
+    case 'wordBogen':if(needTitle())break;wordBogen();break;
     case 'startGame':startGame();break;
     case 'add':{
       const f=(document.getElementById('nF')?.value||'').trim();
@@ -1522,7 +1539,7 @@ function act(e){
     case 'showXlsxExportInfo':{S.showXlsxExportInfo=!S.showXlsxExportInfo;re();break;}
     case 'export':exportHTML();break;
     case 'exportTeacher':exportTeacher();break;
-    case 'exportXlsx':exportXlsx();break;
+    case 'exportXlsx':if(needTitle())break;exportXlsx();break;
     case 'exportTxt':exportTxt();break;
     case 'start':{
       if(!S.pairs.length)return;
