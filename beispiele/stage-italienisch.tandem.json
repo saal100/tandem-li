@@ -6,38 +6,38 @@
   "aufgaben": [
     {
       "frage": "Du kommst bei deiner Gastfamilie (oder deinem Arbeitsort) an. Stell dich vor: Name, woher du kommst, wie lange du bleibst.",
-      "loesung": "«Buongiorno, sono …, vengo da Zurigo. Faccio uno stage qui per due settimane. Piacere!»",
-      "hinweis": "«Piacere!» + Händedruck. In Ticino/Italien schnell «due baci» — nicht erschrecken!"
+      "loesung": "«Buongiorno, sono …, vengo da Zurigo. Faccio uno stage qui per due settimane. Piacere!» / «Mi chiamo …, resto qui due settimane.»",
+      "hinweis": "«Piacere!» sagt man beim Kennenlernen, dazu gibt man die Hand. && Im Ticino und in Italien begrüsst man sich oft schnell mit «due baci» (zwei Küsschen) – nicht erschrecken!"
     },
     {
-      "frage": "Du stehst vor der Haustür deiner Gastfamilie. Frag, ob man die Schuhe auszieht, bevor man reingeht.",
-      "loesung": "«Devo togliermi le scarpe?»",
-      "hinweis": "Reflexiv: togliersi le scarpe. Fragen wirkt immer aufmerksam. In vielen Familien gibt’s «le ciabatte» (Finken) für Gäste. In anderen ist es normal, die Schuhe anzulassen."
+      "frage": "Du stehst vor der Haustür deiner Gastfamilie. Frag, ob man die Schuhe ausziehen muss, bevor man reingeht.",
+      "loesung": "«Devo togliermi le scarpe?» / «Mi tolgo le scarpe?»",
+      "hinweis": "«togliersi le scarpe» ist reflexiv: «Devo togliermi le scarpe?» && Nach den Schuhen zu fragen wirkt aufmerksam: In manchen Familien gibt es «le ciabatte» (Finken) für Gäste, in anderen lässt man die Schuhe an."
     },
     {
       "frage": "Du möchtest wissen, wann bei der Familie gegessen wird. Frag nach.",
-      "loesung": "«A che ora si cena?»",
-      "hinweis": "«si cena» — unpersönliches si, sehr italienisch! In Italien isst man später als bei uns (20–21 Uhr), im Ticino etwa wie zu Hause. Bonus, der wirklich gut ankommt: «Posso aiutare a preparare?»"
+      "loesung": "«A che ora si cena?» / «A che ora ceniamo?» / «A che ora cenate?»",
+      "hinweis": "«si cena» (unpersönliches «si») klingt sehr italienisch, man kann aber auch «ceniamo» oder «cenate» sagen. && In Italien isst man später als bei uns (20–21 Uhr), im Ticino etwa wie in der Deutschschweiz. && Kommt immer gut an: «Posso aiutare a preparare?» (Kann ich beim Zubereiten helfen?)"
     },
     {
       "frage": "Du bist gerade angekommen. Frag, wo du deine Sachen hinstellen kannst.",
-      "loesung": "«Dove posso mettere le mie cose?»",
-      "hinweis": "Einfach und universell. Erweitern: «Dov'è il mio letto?», «Posso lasciare qui la valigia?»."
+      "loesung": "«Dove posso mettere le mie cose?» / «Dove metto le mie cose?»",
+      "hinweis": "«Dove posso mettere …?» ist einfach und passt überall. && Weitere nützliche Fragen bei der Ankunft: «Dov'è il mio letto?», «Posso lasciare qui la valigia?»"
     },
     {
       "frage": "Du brauchst Internet. Frag nach dem WLAN und dem Passwort.",
-      "loesung": "«C'è il wifi? Qual è la password?»",
-      "hinweis": "«C'è …?» = die wichtigste Mini-Struktur überhaupt. Um höflicher zu wirken, kann man häufig ein «chiedo scusa» und ein «forse» hinzufügen. Hier: «Chiedo scusa… c'è forse un wi-fi?»."
+      "loesung": "«C'è il wifi? Qual è la password?» / «Avete il wifi? Mi dite la password?»",
+      "hinweis": "«C'è …?» (Gibt es …?) ist die wichtigste Mini-Struktur überhaupt. && Höflicher wird die Frage mit «chiedo scusa» und «forse»: «Chiedo scusa… c'è forse un wi-fi?»"
     },
     {
       "frage": "Das Abendessen war fein. Bedank dich und sag, dass es sehr gut war.",
-      "loesung": "«Grazie mille, era tutto buonissimo!»",
-      "hinweis": "Superlative werden häufig gebraucht: buonissimo, ottimo! Im italienischsprachigen Raum ist ein Kompliment ans Essen quasi Pflicht und öffnet alle Herzen."
+      "loesung": "«Grazie mille, era tutto buonissimo!» / «Grazie davvero, era tutto ottimo!»",
+      "hinweis": "Superlative braucht man im Italienischen oft: buonissimo, ottimo! && Im italienischsprachigen Raum ist ein Kompliment ans Essen quasi Pflicht – und öffnet alle Herzen."
     },
     {
       "frage": "Nach ein paar Tagen brauchst du frische Kleider. Frag, ob du etwas waschen könntest.",
-      "loesung": "«Potrei lavare alcuni vestiti?»",
-      "hinweis": "«Potrei» (Konditional) = höfliches Bitten. Alternative: «Potrei forse usare la lavatrice?»."
+      "loesung": "«Potrei lavare alcuni vestiti?» / «Posso fare una lavatrice?»",
+      "hinweis": "«Potrei …?» (Konditional) ist die höfliche Form, um etwas zu bitten. && Ebenfalls höflich: «Potrei forse usare la lavatrice?»"
     },
     {
       "frage": "Es ist spät. Sag ganz nett, dass du ins Bett gehst, und verabschiede dich bis morgen.",
@@ -47,82 +47,82 @@
     {
       "frage": "Du bist «al bar» und möchtest einen koffeinfreien Cappuccino bestellen. Was sagst du?",
       "loesung": "«Buongiorno, un cappuccio/ cappuccino decaffeinato, per favore.» (oder kurz: «Un deca, grazie.»)",
-      "hinweis": "Am Tresen kurz und knapp bestellen ist völlig normal. Viele bestellen auch ohne «buongiorno» und «per favore». Kultur-Tipp: Cappuccino nach dem Mittagessen verrät oft Tourist:innen, obwohl auch immer öfters Italiener:innen Cappuccino nach dem Mittagessen bestellen 😉 Und: Espresso heisst einfach «un caffè». Achtung: Je nach Bar kostet ein Cappuccino am Tisch mehr als am Tresen."
+      "hinweis": "Am Tresen bestellt man kurz und knapp, viele sogar ohne «buongiorno» und «per favore». Achtung: Am Tisch kostet ein Cappuccino oft mehr als am Tresen. && Ein Espresso heisst in der Bar einfach «un caffè». && Cappuccino nach dem Mittagessen verrät oft Tourist:innen – auch wenn ihn immer mehr Italiener:innen trinken 😉"
     },
     {
       "frage": "Du möchtest ein Glace mit zwei Kugeln (Schokolade und Zitrone) im Cornet bestellen.",
-      "loesung": "«Vorrei un cono con due gusti: cioccolato e limone, per favore.»",
-      "hinweis": "«il gusto» = die Sorte, «il cono» (Cornet) / «la coppetta» (Becher). Oft fragt man zurück: «Con panna? Con biscotto?» Mit Rahm? Mit Guezli? Antwort parat haben!"
+      "loesung": "«Vorrei un cono con due gusti: cioccolato e limone, per favore.» / «Un cono cioccolato e limone, per favore.»",
+      "hinweis": "«il gusto» = die Sorte; «il cono» = Cornet, «la coppetta» = Becher. && Oft kommt die Rückfrage «Con panna? Con biscotto?» (Mit Rahm? Mit Guezli?) – Antwort parat haben!"
     },
     {
       "frage": "Ihr habt fertig gegessen. Verlang die Rechnung und frag, ob man mit Karte zahlen kann.",
-      "loesung": "«Il conto, per favore. Posso pagare con la carta?»",
-      "hinweis": "Im Restaurant ist oft auch «il coperto» auf der Rechnung (Gedeck-Gebühr, normal in Italien!). Trinkgeld: kein Muss, aufrunden ist nett."
+      "loesung": "«Il conto, per favore. Posso pagare con la carta?» / «Mi porta il conto, per favore? Si può pagare con la carta?»",
+      "hinweis": "«il coperto» auf der Rechnung ist die Gedeck-Gebühr – in Italien normal. && Trinkgeld ist in Italien kein Muss, aufrunden ist aber nett."
     },
     {
       "frage": "Du suchst die Toilette im Restaurant. Frag höflich.",
-      "loesung": "«Scusi, dov'è il bagno?»",
+      "loesung": "«Scusi, dov'è il bagno?» / «Scusi, dov'è la toilette?»",
       "hinweis": "«Scusi» (Sie-Form) an Fremde, «scusa» ist die Du-Form. Dieser Unterschied ist Gold wert, gleich testen!"
     },
     {
       "frage": "Du bist im Supermarkt und findest die Milch nicht. Frag jemanden vom Personal.",
-      "loesung": "«Scusi, dove trovo il latte?»",
+      "loesung": "«Scusi, dove trovo il latte?» / «Scusi, dov'è il latte?»",
       "hinweis": "Versuch gleich die Struktur «Dove trovo …?» mit anderen Produkten durchzuspielen: il pane, le uova, l'acqua frizzante."
     },
     {
       "frage": "Du bist gegen Nüsse allergisch. Sag es und frag, ob Nüsse im Gericht sind.",
-      "loesung": "«Sono allergico/a alle noci. Ci sono noci in questo piatto?»",
-      "hinweis": "Überlebenswichtig! allergico a + Artikel. Luca è allergico alle noci, Clara è allergica al lattosio, Andrea e Sofia sono allergici al glutine."
+      "loesung": "«Sono allergico/a alle noci. Ci sono noci in questo piatto?» / «… Questo piatto contiene noci?»",
+      "hinweis": "«allergico/a a» + Artikel – überlebenswichtig! && Beispiele: Luca è allergico alle noci, Clara è allergica al lattosio, Andrea e Sofia sono allergici al glutine."
     },
     {
       "frage": "Du möchtest dein Essen mitnehmen statt vor Ort essen. Was sagst du?",
-      "loesung": "«Da portare via, per favore.»",
+      "loesung": "«Da portare via, per favore.» / «Da asporto, per favore.»",
       "hinweis": "Kurz und idiomatisch. Gegenteil: «Mangio qui.»"
     },
     {
       "frage": "Erster Arbeitstag (Restaurant, Reitstall, Tennisclub, Berghütte …). Frag, was du tun sollst und womit du anfangen sollst.",
-      "loesung": "«Buongiorno! Cosa posso fare? Da dove comincio?»",
-      "hinweis": "Initiative am ersten Tag = halber Erfolg. Auch nützlich: «Mi può far vedere?» (Können Sie es mir zeigen?)"
+      "loesung": "«Buongiorno! Cosa posso fare? Da dove comincio?» / «Che cosa devo fare? Con che cosa comincio?»",
+      "hinweis": "Am ersten Tag selbst nachfragen zeigt Initiative – das ist schon der halbe Erfolg. && Nützlich am ersten Tag: «Mi può far vedere?» (Können Sie es mir zeigen?)"
     },
     {
       "frage": "Dein Chef / deine Chefin erklärt dir eine Aufgabe. Sag, dass du dich sofort an die Arbeit machst.",
-      "loesung": "«Va bene, mi metto subito al lavoro!»",
-      "hinweis": "«mettersi al lavoro» = sich an die Arbeit machen, idiomatisch und motiviert. Auch: «Ci penso io!» (Das übernehme ich!) macht grossen Eindruck."
+      "loesung": "«Va bene, mi metto subito al lavoro!» / «D'accordo, comincio subito!»",
+      "hinweis": "«mettersi al lavoro» = sich an die Arbeit machen – idiomatisch und motiviert. && «Ci penso io!» (Das übernehme ich!) macht bei der Arbeit grossen Eindruck."
     },
     {
       "frage": "Du hast eine Anweisung nicht verstanden. Bitte darum, es langsamer zu wiederholen.",
       "loesung": "«Scusa/Scusi, non ho capito. Puoi/Può ripetere più lentamente, per favore?»",
-      "hinweis": "Der wichtigste Satz des Stages, übe ihn, bis er automatisch kommt! Nie nicken, wenn man nichts verstanden hat: lieber dreimal fragen als einmal falsch machen."
+      "hinweis": "Der wichtigste Satz des Stages: üben, bis er automatisch kommt! && Nie nicken, wenn man nichts verstanden hat: lieber dreimal fragen als einmal falsch machen."
     },
     {
       "frage": "Du brauchst einen Gegenstand, kennst aber das Wort nicht. Zeig darauf und frag, wie das heisst.",
       "loesung": "«Come si chiama questo in italiano?»",
-      "hinweis": "Zeigen + fragen = beste Vokabelstrategie. Antwort laut wiederholen lassen: «Ah, lo strofinaccio!» (Putzlappen)"
+      "hinweis": "Zeigen und fragen ist die beste Vokabelstrategie. && Das neue Wort gleich laut wiederholen: «Ah, lo strofinaccio!» (Putzlappen)"
     },
     {
       "frage": "Dir ist ein Fehler passiert (etwas ist runtergefallen, falsch serviert …). Entschuldige dich und frag, wie du es wiedergutmachen kannst.",
-      "loesung": "«Mi dispiace, ho fatto un errore. Come posso rimediare?»",
-      "hinweis": "Fehler zugeben + Lösung anbieten = professionell. «rimediare» = wiedergutmachen. Auch: «Scusi, è colpa mia.»"
+      "loesung": "«Mi dispiace, ho fatto un errore. Come posso rimediare?» / «Scusi, ho sbagliato. Cosa posso fare?»",
+      "hinweis": "Fehler zugeben und eine Lösung anbieten wirkt professionell. «rimediare» = wiedergutmachen. && Kurz und ehrlich geht auch: «Scusi, è colpa mia.» (Entschuldigung, das ist meine Schuld.)"
     },
     {
       "frage": "Du arbeitest seit Stunden. Frag, ob du eine kurze Pause machen kannst oder wann Pause ist.",
-      "loesung": "«Posso fare una piccola pausa? / A che ora è la pausa?»",
-      "hinweis": "«una piccola pausa» klingt bescheiden und nett. Timing: nicht mitten im Service fragen! In Italien ist die Kaffeepause heilig (nutzen für Kontakte!)"
+      "loesung": "«Posso fare una piccola pausa? / A che ora è la pausa?» / «Quando facciamo la pausa?»",
+      "hinweis": "«una piccola pausa» klingt bescheiden und nett – aber nicht mitten im Service fragen! && In Italien ist die Kaffeepause heilig – ideal, um Kontakte zu knüpfen."
     },
     {
       "frage": "Du verpasst den Bus und kommst zu spät zur Arbeit. Ruf an und sag Bescheid.",
       "loesung": "«Pronto, buongiorno, sono … Scusi, ho perso il bus. Arrivo con dieci minuti di ritardo, mi dispiace molto.»",
-      "hinweis": "Am Telefon meldet man sich mit «Pronto». Struktur: melden → entschuldigen → Grund → Ankunftszeit → Entschuldigung."
+      "hinweis": "Am Telefon meldet man sich mit «Pronto». && Reihenfolge am Telefon: sich melden → entschuldigen → Grund → Ankunftszeit → nochmals entschuldigen."
     },
     {
       "frage": "Du bist krank und kannst nicht zur Arbeit. Was sagst du am Telefon?",
       "loesung": "«Buongiorno, sono … Sono malato/a, oggi non posso venire. Mi dispiace tanto.»",
-      "hinweis": "Früh anrufen! «Mi dispiace tanto» zeigt echtes Bedauern. «Guarisci presto!» heisst «Gute Besserung»."
+      "hinweis": "Bei Krankheit früh anrufen! «Mi dispiace tanto» zeigt echtes Bedauern. && «Guarisci presto!» heisst «Gute Besserung!»."
     },
     {
       "frage": "Du hast eine Aufgabe erledigt und willst wissen, ob es so gut ist. Frag nach Feedback.",
-      "loesung": "«Va bene così?»",
-      "hinweis": "Drei Wörter, riesige Wirkung: zeigt, dass man Feedback will. Antworten verstehen: «Perfetto!», «Quasi, guarda …»"
+      "loesung": "«Va bene così?» / «È giusto così?»",
+      "hinweis": "«Va bene così?» – drei Wörter, riesige Wirkung: Man zeigt, dass man Feedback will. && Mögliche Antworten: «Perfetto!» oder «Quasi, guarda …» (Fast, schau …)"
     },
     {
       "frage": "Letzter Arbeitstag. Bedank dich, sag, dass du viel gelernt hast, und verabschiede dich.",
@@ -132,32 +132,32 @@
     {
       "frage": "Ihr wart um 16 Uhr verabredet, aber niemand kommt. Was schreibst oder sagst du? (Und: Was machst du nach 15 Minuten?)",
       "loesung": "«Avevamo detto alle 16, o forse mi sono confuso/a? Dove siete? Vi aspetto davanti alla stazione.»",
-      "hinweis": "Erst freundlich nachfragen: vielleicht ein Missverständnis? Nach 15 Minuten: anrufen statt warten. Kultur-Hinweis: In Italien ist ein «quarto d'ora» Verspätung in vielen Kontexten fast normal. Wenn man sich aber in der Piazza verabredet, sind auch halbe und ganze Stunden normal, weil man dort sowieso andere Bekannte treffen kann!"
+      "hinweis": "Erst freundlich nachfragen – vielleicht ist es ein Missverständnis. Nach 15 Minuten anrufen statt warten. && In Italien ist ein «quarto d'ora» Verspätung oft fast normal. Bei einer Verabredung auf der Piazza auch eine halbe oder ganze Stunde – dort trifft man ja sowieso Bekannte!"
     },
     {
       "frage": "Es regnet seit Tagen ohne Pause. Mach Smalltalk und beklage dich über das Wetter.",
-      "loesung": "«Che tempo! Piove da tre giorni…»",
-      "hinweis": "Wetter-Smalltalk = Türöffner. Auch schön: «Non smette più!» Leicht dramatisieren gehört dazu."
+      "loesung": "«Che tempo! Piove da tre giorni…» / «Che brutto tempo! Piove sempre.»",
+      "hinweis": "Smalltalk übers Wetter öffnet Türen. && Typisch und schön: «Non smette più!» (Es hört nicht mehr auf!) – leicht dramatisieren gehört dazu."
     },
     {
       "frage": "Es ist unerträglich heiss. Sag, dass du die Hitze nicht mehr aushältst.",
-      "loesung": "«Che caldo! Non ne posso più.»",
-      "hinweis": "«Non ne posso più» = ich kann nicht mehr. «Che …!»-Ausrufe üben: che caldo, che afa! Che bello, che caldo, che stanchezza…"
+      "loesung": "«Che caldo! Non ne posso più.» / «Che caldo! Non ce la faccio più.»",
+      "hinweis": "«Non ne posso più» = Ich kann nicht mehr. && «Che …!»-Ausrufe gehören zum Alltag: che caldo, che afa, che bello, che stanchezza!"
     },
     {
       "frage": "Jemand lädt dich ein, etwas zu unternehmen. Nimm begeistert an.",
-      "loesung": "«Volentieri! Che bello, ci sto!»",
-      "hinweis": "«Ci sto!» = Ich bin dabei! Wer Einladungen annimmt, findet Anschluss: wichtig im Stage! Alternative, weniger begeistert: «ci sta» (es passt)."
+      "loesung": "«Volentieri! Che bello, ci sto!» / «Certo, con piacere!»",
+      "hinweis": "«Ci sto!» = Ich bin dabei! Weniger begeistert: «ci sta» (es passt). && Wer Einladungen annimmt, findet Anschluss – im Stage besonders wichtig!"
     },
     {
       "frage": "Jemand lädt dich ein, aber du kannst (oder willst) nicht. Lehn höflich ab.",
       "loesung": "«Grazie, sei gentile, ma stasera non posso. Un'altra volta, volentieri!»",
-      "hinweis": "Formel: Dank → Absage → Gegenangebot. So bleibt die Tür offen. «Sei gentile» nicht vergessen!"
+      "hinweis": "Höflich absagen in drei Schritten: Dank → Absage → Gegenangebot. So bleibt die Tür offen. && «Sei gentile» (Das ist nett von dir) nicht vergessen!"
     },
     {
       "frage": "Du möchtest mit den anderen nach der Arbeit etwas trinken gehen. Schlag es vor.",
-      "loesung": "«Andiamo a bere qualcosa dopo il lavoro?»",
-      "hinweis": "«Andiamo a …?» = einfachste Vorschlagsform. Auch: «Ci facciamo un aperitivo?». «Ci facciamo X?» zeigt, dass man mittlerweile dazugehört."
+      "loesung": "«Andiamo a bere qualcosa dopo il lavoro?» / «Dopo il lavoro beviamo qualcosa insieme?»",
+      "hinweis": "«Andiamo a …?» ist die einfachste Form, etwas vorzuschlagen. && «Ci facciamo un aperitivo?» zeigt, dass man mittlerweile dazugehört."
     },
     {
       "frage": "Jemand spricht viel zu schnell mit dir. Bitte die Person (per Du), langsamer zu sprechen.",
@@ -166,38 +166,38 @@
     },
     {
       "frage": "Jemand nervt dich und lässt dich nicht in Ruhe. Schick ihn/sie höflich in die Wüste.",
-      "loesung": "«Senti, lasciami in pace, per favore.»",
-      "hinweis": "Höflich, aber bestimmt: ruhiger Ton, klarer Blick. Stärker (wenn nötig): «Adesso basta, eh!»"
+      "loesung": "«Senti, lasciami in pace, per favore.» / «Basta, per favore. Lasciami stare.»",
+      "hinweis": "Höflich, aber bestimmt: ruhiger Ton, klarer Blick. && Wenn das nicht reicht, deutlicher: «Adesso basta, eh!»"
     },
     {
       "frage": "Du hast dich verlaufen und suchst den Bahnhof. Frag jemanden auf der Strasse.",
-      "loesung": "«Scusi, cerco la stazione. Da che parte è?»",
-      "hinweis": "«Da che parte è?» = in welche Richtung? Antworten verstehen üben: sempre dritto, a sinistra, a destra."
+      "loesung": "«Scusi, cerco la stazione. Dov'è?» / «Scusi, come arrivo alla stazione?»",
+      "hinweis": "Wichtige Wörter, um die Antwort zu verstehen: sempre dritto, a sinistra, a destra."
     },
     {
       "frage": "Du hast den Bus verpasst. Frag, wann der nächste fährt.",
-      "loesung": "«Ho perso il bus. A che ora parte il prossimo?»",
+      "loesung": "«Ho perso il bus. A che ora parte il prossimo?» / «Quando passa il prossimo?»",
       "hinweis": "«perdere il bus» = verpassen."
     },
     {
       "frage": "Dein Handy ist leer. Frag, ob du es irgendwo laden kannst — oder frag jemanden nach der Uhrzeit.",
       "loesung": "«Ho il telefono scarico. Posso caricarlo da qualche parte? / Scusi, sa che ore sono?»",
-      "hinweis": "«scarico» = leer (Akku), «il caricatore» = Ladegerät. «Sa che ore sono?» = klassische Kontaktfrage."
+      "hinweis": "«scarico» = leer (Akku), «il caricatore» = Ladegerät. && «Sa che ore sono?» ist die klassische Frage, um mit jemandem ins Gespräch zu kommen."
     },
     {
       "frage": "Etwas stimmt nicht (Zimmer, Essen, Material …). Drück deine Unzufriedenheit höflich aus und such eine Lösung.",
       "loesung": "«Scusi, c'è un piccolo problema con … Possiamo trovare una soluzione?»",
-      "hinweis": "«un piccolo problema» — verkleinern entschärft. Reklamieren auf Italienisch: freundlich, lösungsorientiert, mit einem Lächeln — nie frontal."
+      "hinweis": "«un piccolo problema» – verkleinern entschärft. && Reklamieren auf Italienisch: freundlich, lösungsorientiert, mit einem Lächeln – nie frontal."
     },
     {
       "frage": "Es gab ein Missverständnis: Man hat dich falsch verstanden. Kläre es.",
-      "loesung": "«No, non volevo dire questo. Volevo dire che …»",
-      "hinweis": "Missverständnisse sofort klären! «Volevo dire …» = ich meinte … Auch gut: «Ci siamo capiti male.»"
+      "loesung": "«No, non volevo dire questo. Volevo dire che …» / «Non intendevo questo. Intendevo che …»",
+      "hinweis": "Missverständnisse sofort klären! «Volevo dire …» = Ich meinte … && Auch gut: «Ci siamo capiti male.» (Wir haben uns falsch verstanden.)"
     },
     {
       "frage": "Du fühlst dich nicht gut. Sag es und frag nach einer Apotheke in der Nähe.",
-      "loesung": "«Non mi sento bene. C'è una farmacia qui vicino?»",
-      "hinweis": "«Non mi sento bene» deckt alles ab. Präziser: «Mi fa male la testa / la pancia.» (Achtung Struktur: mi fa male + Körperteil)."
+      "loesung": "«Non mi sento bene. C'è una farmacia qui vicino?» / «Sto male. Dov'è la farmacia più vicina?»",
+      "hinweis": "«Non mi sento bene» passt bei allen Beschwerden. && Präziser: «Mi fa male la testa / la pancia.» (Struktur: mi fa male + Körperteil)"
     },
     {
       "frage": "Echter Notfall: Jemand ist verletzt. Ruf um Hilfe und bitte jemanden, die Ambulanz zu rufen.",

@@ -17,7 +17,7 @@
     {
       "frage": "«Alle meine Freund:innen finden das neue Handy super. Also ist es das beste Handy auf dem Markt.»",
       "loesung": "Nein: Die Stichprobe ist zu klein und nicht repräsentativ.",
-      "hinweis": "Wenige, ähnliche Personen sagen wenig über «alle» aus. Und «super finden» heisst nicht «das beste sein»."
+      "hinweis": "Wenige, ähnliche Personen sagen wenig über «alle» aus. && Und «super finden» heisst nicht «das beste sein»."
     },
     {
       "frage": "«Entweder verbieten wir Autos ganz, oder wir können fürs Klima gar nichts tun.»",
@@ -37,12 +37,12 @@
     {
       "frage": "«Ein berühmter Fussballer empfiehlt dieses Shampoo. Also ist es gut für die Haare.»",
       "loesung": "Nein: falsche Autorität.",
-      "hinweis": "Ein Fussballer ist Experte für Fussball, nicht für Haarpflege. Zudem wird er für die Werbung bezahlt."
+      "hinweis": "Ein Fussballer ist Experte für Fussball, nicht für Haarpflege. && Zudem wird er für die Werbung bezahlt."
     },
     {
       "frage": "«Eine Umfrage auf der Website eines Autoclubs zeigt: 85 % sind gegen Tempo 30.»",
       "loesung": "Wenig aussagekräftig: verzerrte Stichprobe.",
-      "hinweis": "Wer auf dieser Website abstimmt, ist kaum repräsentativ für die Bevölkerung. Immer fragen: Wer wurde befragt – und von wem?"
+      "hinweis": "Wer auf dieser Website abstimmt, ist kaum repräsentativ für die Bevölkerung. && Immer fragen: Wer wurde befragt – und von wem?"
     },
     {
       "frage": "«Wenn wir das Handy in der Pause erlauben, schauen bald alle auch im Unterricht nur noch aufs Handy, und am Ende lernt niemand mehr etwas.»",

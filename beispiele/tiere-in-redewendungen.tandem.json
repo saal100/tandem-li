@@ -7,7 +7,7 @@
     {
       "frage": "Zwei Fliegen mit einer Klappe schlagen (zwei Ziele mit einer Handlung erreichen)",
       "loesung": "E: to kill two birds with one stone\nI: prendere due piccioni con una fava\nS: matar dos pájaros de un tiro",
-      "hinweis": "Aus Fliegen werden Vögel oder Tauben. Französisch ohne Tier: faire d’une pierre deux coups."
+      "hinweis": "Aus Fliegen werden Vögel oder Tauben. && Französisch ohne Tier: faire d’une pierre deux coups."
     },
     {
       "frage": "Krokodilstränen weinen (falsches Mitleid zeigen)",
@@ -22,12 +22,12 @@
     {
       "frage": "Einen Frosch im Hals haben (heiser sein)",
       "loesung": "E: to have a frog in one’s throat\nF: avoir un chat dans la gorge",
-      "hinweis": "Im Französischen sitzt eine Katze im Hals! Italienisch und Spanisch sagen es ohne Tier."
+      "hinweis": "Im Französischen sitzt eine Katze im Hals! && Italienisch und Spanisch sagen es ohne Tier."
     },
     {
       "frage": "Die Katze im Sack kaufen (etwas ungeprüft kaufen)",
       "loesung": "F: acheter chat en poche\nE: to buy a pig in a poke\nS: dar gato por liebre",
-      "hinweis": "Englisch: ein Schwein im Sack. Spanisch heisst es «jemandem eine Katze statt eines Hasen andrehen», also betrügen. Italienisch ohne Tier: comprare a scatola chiusa."
+      "hinweis": "Englisch: ein Schwein im Sack. && Spanisch heisst es «jemandem eine Katze statt eines Hasen andrehen», also betrügen. && Italienisch ohne Tier: comprare a scatola chiusa."
     },
     {
       "frage": "Hunde, die bellen, beissen nicht",
@@ -52,7 +52,7 @@
     {
       "frage": "Da liegt der Hund begraben (das ist der Kern des Problems)",
       "loesung": "I: qui casca l’asino",
-      "hinweis": "Im Italienischen fällt hier ein Esel hin. Andere Sprachen ohne Tier: E that’s the crux, F c’est là que le bât blesse, S ahí está el quid."
+      "hinweis": "Im Italienischen fällt hier ein Esel hin. && Andere Sprachen ohne Tier: E that’s the crux, F c’est là que le bât blesse, S ahí está el quid."
     }
   ]
 }
