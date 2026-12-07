@@ -36,7 +36,7 @@ h1,h2{font-family:'Antonio','Arial Narrow',sans-serif;font-weight:700;text-trans
 .logo-home{background:none;border:none;padding:0;margin:0;cursor:pointer;font:inherit;color:inherit}
 .logo-home:hover .logo{opacity:.7}
 .logo{font-family:'Josefin Sans',sans-serif;font-weight:700;letter-spacing:.01em;display:inline-flex;align-items:baseline;line-height:1;color:var(--ink)}
-.logo-dot{display:inline-block;width:.24em;height:.24em;border-radius:50%;background:var(--yl);border:max(1px,.028em) solid var(--ink);margin:0 .05em;box-sizing:border-box}
+.logo-dot{display:inline-block;width:.24em;height:.24em;border-radius:var(--organic);background:var(--yl);border:max(1px,.028em) solid var(--ink);margin:0 .05em;box-sizing:border-box}
 .logo-dot-bulb{display:inline-flex;align-items:center;justify-content:center;width:.38em;height:.38em;margin:0 .07em}
 .logo-dot-bulb svg{width:68%;height:68%;display:block}
 
@@ -158,6 +158,27 @@ textarea{resize:vertical}
 .wv-off{cursor:default}
 .wv-off .wv-play{opacity:.35}
 a.wv{text-decoration:none}
+.hints{display:flex;flex-direction:column;gap:clamp(4px,.8vh,8px);width:100%;max-width:520px;border-top:1px solid var(--bg3);padding-top:clamp(8px,1.4vh,14px);flex-shrink:0}
+.hint-row{display:flex;align-items:flex-start;gap:12px}
+.hint-blob{flex:0 0 auto;width:clamp(26px,3.8vh,36px);height:clamp(26px,3.8vh,36px);border-radius:var(--organic);background:var(--yl);border:var(--line);display:flex;align-items:center;justify-content:center;margin-top:1px}
+.hint-blob svg{width:64%;height:64%}
+.hint-txt{margin:0;font-size:clamp(14px,min(1.4vw,2.35vh),21px);line-height:1.35;color:var(--ink);text-align:left;padding-top:clamp(3px,.6vh,7px)}
+.coach-card .sol-text{font-size:clamp(20px,min(2.8vw,4.3vh),44px)}
+.coach-card.many-hints .sol-text{font-size:clamp(18px,min(2.4vw,3.6vh),38px)}
+.many-hints .hint-txt{font-size:clamp(13px,min(1.3vw,2.15vh),20px)}
+.many-hints .score-btn{padding-top:8px;padding-bottom:8px}
+.many-hints .hints{gap:clamp(2px,.5vh,6px);padding-top:clamp(6px,1vh,10px)}
+.many-hints .hint-row{gap:9px}
+.many-hints .hint-blob{width:clamp(22px,3.2vh,32px);height:clamp(22px,3.2vh,32px)}
+.many-hints .hint-txt{line-height:1.28;padding-top:clamp(2px,.4vh,5px)}
+.sol-hide-blob{width:30px!important;height:30px!important;margin:0}
+.sol-hide-blob svg{width:70%!important;height:70%!important}
+.hint-help{font-size:var(--fs-xs);color:var(--ink3);margin:5px 0 0}
+.hint-help+.hint-help{margin-top:2px}
+.pr-box{white-space:pre-wrap;font-size:var(--fs-xs);line-height:1.5;border:var(--line);border-radius:10px;padding:10px 12px;max-height:46vh;overflow:auto;background:#fff;color:var(--ink);text-align:left;outline:none}
+.pr-box:focus{box-shadow:0 0 0 3px var(--yl)}
+.pr-fill{background:var(--yl);color:var(--ink);border-radius:3px;padding:0 2px}
+.faq code,.hint-help code{background:var(--bg2);border-radius:4px;padding:0 4px;font-weight:700;color:var(--ink)}
 .print-opts{margin:16px 0 6px}
 .print-opts .btn{display:flex;align-items:center;justify-content:center;gap:8px}
 .ico-print-w{width:1.3em;height:1.3em}
@@ -609,6 +630,7 @@ const S={
 
 // Glühbirne (Strichzeichnung) — geschlossen und «an»
 const BULB=`<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 5C20.4 5 12 13.6 12 24.3c0 7.2 3.6 11.6 6.9 15.6 2.4 2.9 4.1 5.3 4.1 8.6v1.5h18v-1.5c0-3.3 1.7-5.7 4.1-8.6 3.3-4 6.9-8.4 6.9-15.6C52 13.6 43.6 5 32 5z" fill="#fff" stroke="#141414" stroke-width="2.6" stroke-linejoin="round"/><path d="M24 54.5h16M26 59.5h12" stroke="#141414" stroke-width="2.6" stroke-linecap="round"/><path d="M26.5 28.5l5.5 6 5.5-6M32 34.5V49" fill="none" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const HINT_ICON=`<svg viewBox="0 0 64 64" aria-hidden="true"><g fill="#fff" stroke="#141414" stroke-width="4" stroke-linejoin="round"><path d="M4 44 L10 14 a5 5 0 0 1 5-4h7a4 4 0 0 1 4 4v30z"/><path d="M60 44 L54 14 a5 5 0 0 0 -5-4h-7a4 4 0 0 0 -4 4v30z"/><rect x="26" y="20" width="12" height="14"/><circle cx="16" cy="46" r="12.5"/><circle cx="48" cy="46" r="12.5"/></g></svg>`;
 const BULB_ON=`<svg viewBox="-8 -8 80 80" aria-hidden="true"><path d="M32 -5v5M9 3l3.5 3.5M55 3l-3.5 3.5M-2 23h5M61 23h5" stroke="#141414" stroke-width="2.6" stroke-linecap="round"/><path d="M32 5C20.4 5 12 13.6 12 24.3c0 7.2 3.6 11.6 6.9 15.6 2.4 2.9 4.1 5.3 4.1 8.6v1.5h18v-1.5c0-3.3 1.7-5.7 4.1-8.6 3.3-4 6.9-8.4 6.9-15.6C52 13.6 43.6 5 32 5z" fill="#F9EC5A" stroke="#141414" stroke-width="2.6" stroke-linejoin="round"/><path d="M24 54.5h16M26 59.5h12" stroke="#141414" stroke-width="2.6" stroke-linecap="round"/><path d="M26.5 28.5l5.5 6 5.5-6M32 34.5V49" fill="none" stroke="#141414" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const TROPHY_PATHS=`<path d="M20 14h-6.5c0 7.5 3.4 11.6 8.2 12.6M44 14h6.5c0 7.5-3.4 11.6-8.2 12.6" fill="none" stroke="#141414" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 9h24v15.5C44 31.6 38.6 37 32 37s-12-5.4-12-12.5z" fill="#F9EC5A" stroke="#141414" stroke-width="2.6" stroke-linejoin="round"/><path d="M29 37v6h6v-6" fill="#F9EC5A" stroke="#141414" stroke-width="2.6" stroke-linejoin="round"/><path d="M23 43h18v7H23z" fill="#F9EC5A" stroke="#141414" stroke-width="2.6" stroke-linejoin="round"/><path d="M19 55h26" stroke="#141414" stroke-width="2.6" stroke-linecap="round"/><path d="M32 15.5l1.9 3.9 4.3.6-3.1 3 .7 4.3-3.8-2-3.8 2 .7-4.3-3.1-3 4.3-.6z" fill="none" stroke="#141414" stroke-width="2" stroke-linejoin="round"/>`;
 const TROPHY_BIG=`<svg class="trophy-big" viewBox="-8 -10 80 80" aria-hidden="true"><path d="M32 -7v5M10 0l3.5 3.5M54 0l-3.5 3.5M0 18h5M59 18h5" stroke="#141414" stroke-width="2.6" stroke-linecap="round"/>${TROPHY_PATHS}</svg>`;
@@ -656,6 +678,8 @@ document.addEventListener('keydown',e=>{
     re();
   }
 });
+// Mehrere Coaching-Hinweise im selben Feld, getrennt durch &&
+function hintsOf(p){return String(p.hinweis||'').split('&&').map(x=>x.trim()).filter(Boolean);}
 function startGame(){Object.assign(S,{idx:0,showSol:false,scored:false,scoresL:[],scoresR:[],lastPts:null,phase:'game'});re();}
 function doNext(){
   const ni=S.idx+1;
@@ -733,7 +757,20 @@ function re(){
 
 /* ══ AUTO-FIT: Schriftgrösse an Textmenge und Bildschirm anpassen ══ */
 function fitAllText(){
+  // Lösungskarte mit Hinweisen: Lösung und Hinweise gemeinsam verkleinern, bis alles Platz hat
+  document.querySelectorAll('.coach-card').forEach(card=>{
+    const sol=card.querySelector('.sol-text');const hs=[...card.querySelectorAll('.hint-txt')];
+    if(!sol||!hs.length)return;
+    sol.style.fontSize='';hs.forEach(h=>h.style.fontSize='');
+    // zuerst die Lösung verkleinern (bis knapp über Hinweisgrösse), dann beide zusammen
+    let s=parseFloat(getComputedStyle(sol).fontSize),h=parseFloat(getComputedStyle(hs[0]).fontSize),guard=120;
+    const over=()=>card.scrollHeight>card.clientHeight+1;
+    const set=()=>{sol.style.fontSize=s+'px';hs.forEach(x=>x.style.fontSize=h+'px');};
+    while(guard-->0&&over()&&s>Math.max(16,h*1.2)){s-=1;set();}
+    while(guard-->0&&over()&&(s>14||h>12)){h=Math.max(12,h-0.5);s=Math.max(14,Math.min(s,h*1.2));set();}
+  });
   document.querySelectorAll('.q-text,.sol-text,.mini-q-text').forEach(el=>{
+    if(el.classList.contains('sol-text')&&el.closest('.coach-card')&&el.closest('.coach-card').querySelector('.hint-txt'))return;
     el.style.fontSize='';
     const box=el.closest('.q-inner')||el.closest('.coach-card')||el.closest('.mini-body');
     if(!box)return;
@@ -952,12 +989,13 @@ function siteHTML(){
    ['Muss ich alle Aufgaben von Hand eintippen?',`<p>Nein. Unter «Tandemli erstellen» gibt es drei Wege, die sich auch kombinieren lassen:</p>
      <ul class="faq-list">
        <li><strong>Von Hand eintippen:</strong> Aufgabe, Musterlösung und (optional) einen Coaching-Hinweis eingeben.</li>
-       <li><strong>Aus Excel importieren:</strong> Spalte A enthält die Aufgabe, Spalte B die Musterlösung, Spalte C (optional) den Coaching-Hinweis. Zeile 1 ist die Kopfzeile.</li>
+       <li><strong>Aus Excel importieren:</strong> Spalte A enthält die Aufgabe, Spalte B die Musterlösung, Spalte C (optional) den Coaching-Hinweis. Mehrere Hinweise trennst du mit &amp;&amp;. Zeile 1 ist die Kopfzeile.</li>
        <li><strong>Gespeichertes Tandemli öffnen:</strong> ein eigenes oder von Kolleg:innen erhaltenes Tandemli laden und anpassen.</li>
      </ul>
      <p>Die Excel-Tabelle kannst du auch von einer KI erstellen lassen. <button class="link-btn" data-a="showPrompt">Hier ist ein fertiger Prompt dafür.</button> Prüfe die Musterlösungen aber immer, bevor du das Tandemli mit der Klasse teilst.</p>`],
    ['Kann ich Audios einbauen?','Nein. Tandem.li ist bewusst rein textbasiert und kommt ohne Server aus. Audios müssten irgendwo gespeichert werden: auf einem Server oder in der Tandemli-Datei, die dadurch sehr gross würde. Dafür bleibt Tandem.li schlank und datenschutzfreundlich, denn es werden keine Daten übertragen oder gespeichert.'],
    ['Kann ich Links einfügen?','Ja. Schreib die Webadresse einfach in die Aufgabe, die Musterlösung oder den Hinweis, zum Beispiel https://www.srf.ch/… Tandem.li zeigt davon nur den Namen der Website an («srf.ch ↗»). Ein Klick öffnet die Seite in einem neuen Tab, das Tandemli läuft im Hintergrund weiter. Links funktionieren nur mit Internetverbindung.'],
+   ['Kann ich zu einer Aufgabe mehrere Hinweise geben?','Ja. Schreib alle Hinweise ins selbe Feld «Coaching-Hinweis» und trenne sie mit <code>&amp;&amp;</code>, zum Beispiel: <em>Es gibt einen festen Ausdruck mit «ora». &amp;&amp; Nach «non vedo l’ora» folgt «di».</em> Nach «Lösung anzeigen» erscheint jeder Hinweis auf einer eigenen Zeile mit dem Fernglas. In Excel funktioniert es genau gleich: alle Hinweise in Spalte C, getrennt mit &amp;&amp;. Auch auf dem Tandembogen steht dann jeder Hinweis auf einer eigenen Zeile.'],
    ['Kann ich meine Tandemli später weiterbearbeiten?','Ja. Unter «Tandemli erstellen» → «Gespeichertes Tandemli öffnen» öffnest du ein bereits gespeichertes Tandemli wieder, kannst es ändern und neu abspeichern. Zusätzlich lässt es sich als Excel-Datei speichern, mit Titel und Anweisung.'],
    ['Welche Geräte brauche ich im Unterricht?','<p>Pro Zweierteam ein Gerät mit Browser (Laptop, Tablet) und einen einfachen Sichtschutz – ein aufgestelltes Buch oder Mäppli genügt, damit beide nur ihre Hälfte des Bildschirms sehen.</p><p>Es geht auch ganz ohne Geräte – siehe «Kann ich ein Tandemli ausdrucken?».</p>'],
    ['Kann ich ein Tandemli ausdrucken?','<p>Ja, als Tandembogen – ideal ohne Geräte oder zum Wiederholen zu Hause, z.&nbsp;B. vor einer Prüfung.</p><ul class="print-who"><li><strong>Als Lehrperson:</strong> beim Erstellen unter «Tandemli speichern».</li><li><strong>Als Lernende:r:</strong> Wenn du ein Tandemli öffnest, klickst du auf das Drucker-Symbol <svg viewBox="0 0 24 24" aria-hidden="true" class="ico-print ico-inl"><path d="M7 9V3.5h10V9" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><rect x="3" y="9" width="18" height="8" rx="2" fill="#F9EC5A" stroke="currentColor" stroke-width="2"/><path d="M7 14h10v6.5H7z" fill="#fff" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="17.5" cy="11.8" r="1" fill="currentColor"/></svg> in der Mitte. Auch am Ende, bei der Auswertung, findest du es.</li></ul><p>Das Blatt wird in der Mitte gefaltet, jede Person sieht nur ihre Spalte. Als Word-Datei kannst du den Bogen vorher anpassen.</p>'],
@@ -1074,24 +1112,39 @@ function introHTML(){
 // ══ SETUP ══
 const AI_PROMPT=`Erstelle mir eine Excel-Tabelle (.xlsx) für eine Tandemübung.
 
-Thema: [z. B. Passato prossimo mit «essere» und «avere»]
-Stufe/Niveau: [z. B. 2. Gymnasialklasse, A2]
+Thema: [z. B. Englisch: unregelmässige Verben im Simple Past]
+Stufe/Niveau: [z. B. 1. Gymnasialklasse, A2]
 Anzahl Aufgaben: [z. B. 20]
+
+Meine Beispielaufgabe (optional – löschen, falls du keine hast):
+Aufgabe: [z. B. Yesterday I (go) to the cinema.]
+Musterlösung: [z. B. Yesterday I went to the cinema.]
+Coaching-Hinweis: [z. B. «Go» ist unregelmässig: go – went – gone. && «Yesterday» verlangt das Simple Past.]
+Orientiere dich an dieser Aufgabe: ähnliche Art, ähnliches Niveau, ähnliche Länge.
 
 Format:
 – Zeile 1 ist die Kopfzeile: Aufgabe | Musterlösung | Coaching-Hinweis
 – Spalte A: die Aufgabe, kurz und so formuliert, dass man sie mündlich lösen kann
 – Spalte B: die korrekte Musterlösung, möglichst kurz
-– Spalte C: eine kurze Erklärung, mit der die coachende Person begründen kann, warum die Lösung stimmt
+– Spalte C: eine oder mehrere kurze Erklärungen, mit denen die coachende Person begründen kann, warum die Lösung stimmt. Mehrere Hinweise stehen in derselben Zelle, getrennt mit &&
 – keine weiteren Spalten, keine leeren Zeilen, keine Nummerierung
 – die Aufgaben sind von leicht nach schwierig geordnet
 
-Falls du keine Excel-Datei erstellen kannst: Gib mir die Tabelle so aus, dass ich sie direkt in Excel einfügen kann.`;
+Beispiel für das Format (zeigt nur den Aufbau, nicht das Thema):
+
+Aufgabe | Musterlösung | Coaching-Hinweis
+Ein Schläger und ein Ball kosten zusammen Fr. 1.10. Der Schläger kostet einen Franken mehr als der Ball. Wie viel kostet der Ball? | 5 Rappen. | Die spontane Antwort «10 Rappen» ist falsch. && Dann würde der Schläger Fr. 1.10 kosten, zusammen also Fr. 1.20.
+Eine Seerose verdoppelt jeden Tag ihre Fläche. Nach 48 Tagen bedeckt sie den ganzen See. Nach wie vielen Tagen bedeckt sie die Hälfte? | Nach 47 Tagen. | Rückwärts denken: Am Tag vor dem ganzen See war es die Hälfte.
+
+Falls du keine Excel-Datei erstellen kannst: Gib mir eine Tabelle mit genau drei Spalten aus – keine Aufzählung, kein Fliesstext –, damit ich sie direkt in Excel einfügen kann.`;
+// Prompt-Anzeige: Angaben in [eckigen Klammern] gelb markieren (beim Kopieren ohne Farbe)
+function copyFallback(txt){const ta=document.createElement('textarea');ta.value=txt;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}ta.remove();}
+function promptMarked(){return esc(AI_PROMPT).replace(/\[[^\]\n]*\]/g,m=>`<mark class="pr-fill">${m}</mark>`);}
 function promptModalHTML(){
   return`<div class="modal-bg" data-a="closePrompt"><div class="modal" onclick="event.stopPropagation()">
     <h2>Excel mit einer KI erstellen</h2>
-    <p>Kopiere diesen Prompt in einen Chatbot (z.&nbsp;B. Claude), ersetze die Angaben in [eckigen Klammern] und importiere die fertige Tabelle unter «Tandemli erstellen» mit «Aus Excel importieren».</p>
-    <textarea id="aiPrompt" rows="14" style="font-size:var(--fs-xs);line-height:1.5">${esc(AI_PROMPT)}</textarea>
+    <p>Kopiere diesen Prompt in einen Chatbot (z.&nbsp;B. Claude). Ersetze vorher die <mark class="pr-fill">gelb markierten Angaben in [eckigen Klammern]</mark> durch deine eigenen – direkt hier im Feld oder im Chatbot. Importiere die fertige Tabelle unter «Tandemli erstellen» mit «Aus Excel importieren».</p>
+    <div id="aiPrompt" class="pr-box" contenteditable="true" spellcheck="false" role="textbox" aria-multiline="true" aria-label="Prompt">${promptMarked()}</div>
     <p style="font-size:var(--fs-xs);margin-top:10px"><strong>Wichtig:</strong> Prüfe die Musterlösungen, bevor du das Tandemli mit der Klasse teilst! Korrigiere allfällige Fehler der KI und passe die Aufgaben den Vorkenntnissen deiner Schüler:innen an.</p>
     <button class="modal-close caps" data-a="copyPrompt">Prompt kopieren</button>
     <button class="link-btn" data-a="closePrompt" style="display:block;margin:12px auto 0">Schliessen</button>
@@ -1111,6 +1164,8 @@ function setupHTML(){
         </div>
         <label for="eH">Coaching-Hinweis <span class="opt">(optional)</span></label>
         <textarea id="eH" rows="2">${esc(p.hinweis||'')}</textarea>
+        <p class="hint-help">Mehrere Hinweise? Trenne sie mit <code>&amp;&amp;</code> – jeder Hinweis erscheint dann auf einer eigenen Zeile.</p>
+<p class="hint-help">Tipp: Für einen Link schreibst du einfach die Webadresse (https://…) in die Aufgabe, die Lösung oder den Hinweis.</p>
         <div style="display:flex;gap:8px;margin-top:10px"><button class="btn btn-ink" data-a="saveEdit">Änderung speichern</button><button class="btn" data-a="cancelEdit">Abbrechen</button></div>
       </div>`;
       return`<div class="pair-row${i===S.flashIdx?' flash':''}" draggable="true" data-i="${i}" data-drag="y">
@@ -1167,6 +1222,8 @@ function setupHTML(){
           <div style="margin-bottom:12px">
             <label for="nH">Begründung / Coaching-Hinweis <span class="opt">(optional — erscheint beim Coachen unter der Lösung)</span></label>
             <textarea id="nH" rows="2" placeholder="z. B. «Look forward to» ist ein fester Ausdruck für «sich freuen auf».">${esc(S.tmpH)}</textarea>
+            <p class="hint-help">Mehrere Hinweise? Trenne sie mit <code>&amp;&amp;</code> – jeder Hinweis erscheint dann auf einer eigenen Zeile.</p>
+<p class="hint-help">Tipp: Für einen Link schreibst du einfach die Webadresse (https://…) in die Aufgabe, die Lösung oder den Hinweis.</p>
           </div>
           <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
             <button class="btn btn-ink" data-a="add">Aufgabe hinzufügen</button>
@@ -1275,9 +1332,9 @@ function gameHTML(){
           <span class="bulb-label caps">Lösung anzeigen</span>
         </button>`;
     }else{
-      inside=`${S.scored?'':`<button class="sol-hide caps" data-a="sol">${BULB_ON}Lösung verbergen</button>`}
+      inside=`${S.scored?'':`<button class="sol-hide caps" data-a="sol"><span class="hint-blob sol-hide-blob">${BULB}</span>Lösung verbergen</button>`}
         <p class="sol-text">${lnk(p.loesung)}</p>
-        ${p.hinweis?`<p class="hint">💡 ${lnk(p.hinweis)}</p>`:''}`;
+        ${hintsOf(p).length?`<div class="hints">${hintsOf(p).map(h=>`<div class="hint-row"><span class="hint-blob">${HINT_ICON}</span><p class="hint-txt">${lnk(h)}</p></div>`).join('')}</div>`:''}`;
       if(!S.scored){
         inside+=`<p class="score-label">Die Antwort meines Gegenübers war:</p>
           <div class="score-row">
@@ -1300,7 +1357,7 @@ function gameHTML(){
           <p class="mini-q-text">${lnk(p.frage)}</p>
         </div>
       </div>
-      <div class="coach-card">
+      <div class="coach-card${hintsOf(p).length>=2?' many-hints':''}">
         ${inside}
       </div>
       <div class="my-score">Mein Punktestand: <strong>${myScore}</strong><span class="prog-badge">${prog}</span></div>
@@ -1483,7 +1540,7 @@ function printBogen(){
   const ps=S.pairs.filter(p=>(p.frage||'').trim());
   if(!ps.length)return;
   const task=(p,i)=>`<td class="pb-task"><p class="pb-lab">Aufgabe ${i+1}</p><p class="pb-q">${plainTxt(p.frage)}</p></td>`;
-  const sol=(p,i)=>`<td class="pb-sol"><p class="pb-lab">Lösung ${i+1}</p><p class="pb-a">${plainTxt(p.loesung)}</p>${(p.hinweis||'').trim()?`<p class="pb-h">💡 ${plainTxt(p.hinweis)}</p>`:''}</td>`;
+  const sol=(p,i)=>`<td class="pb-sol"><p class="pb-lab">Lösung ${i+1}</p><p class="pb-a">${plainTxt(p.loesung)}</p>${hintsOf(p).map(h=>`<p class="pb-h">💡 ${plainTxt(h)}</p>`).join('')}</td>`;
   const rows=ps.map((p,i)=>`<tr>${i%2===0?task(p,i)+sol(p,i):sol(p,i)+task(p,i)}</tr>`).join('');
   document.getElementById('printArea').innerHTML=`
     <div class="pb">
@@ -1507,7 +1564,7 @@ function wordBogen(){
   const cell=(inner,last)=>`<td style="width:50%;vertical-align:top;padding:4pt 7pt;border-bottom:${B};${last?'':'border-right:'+B+';'}">${inner}</td>`;
   const lab=t=>`<p style="font-size:6.5pt;color:#777;margin:0 0 1.5pt;text-transform:uppercase;letter-spacing:1.5pt">${t}</p>`;
   const task=(p,i)=>lab('Aufgabe '+(i+1))+`<table style="width:100%;border-collapse:collapse"><tr><td style="background:#F9EC5A;border:1.5pt solid #141414;padding:3.5pt 6pt;font-weight:bold;font-size:10pt">${plainTxt(p.frage)}</td></tr></table>`;
-  const sol=(p,i)=>lab('Lösung '+(i+1))+`<p style="font-size:9.5pt;margin:0 0 2pt">${plainTxt(p.loesung)}</p>`+((p.hinweis||'').trim()?`<p style="font-size:8.5pt;color:#444;font-style:italic;margin:0">💡 ${plainTxt(p.hinweis)}</p>`:'');
+  const sol=(p,i)=>lab('Lösung '+(i+1))+`<p style="font-size:9.5pt;margin:0 0 2pt">${plainTxt(p.loesung)}</p>`+hintsOf(p).map(h=>`<p style="font-size:8.5pt;color:#444;font-style:italic;margin:0">💡 ${plainTxt(h)}</p>`).join('');
   const rows=ps.map((p,i)=>'<tr>'+(i%2===0?cell(task(p,i),0)+cell(sol(p,i),1):cell(sol(p,i),0)+cell(task(p,i),1))+'</tr>').join('');
   const th=(t,last)=>`<th style="width:50%;background:#141414;color:#fff;text-align:left;font-size:10pt;font-weight:bold;letter-spacing:1.5pt;padding:2.5pt 7pt;${last?'':'border-right:'+B+';'}">${t}</th>`;
   const doc=`<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word"><head><meta charset="utf-8"><title>${esc(S.setName||'Tandembogen')}</title>
@@ -1573,10 +1630,10 @@ function act(e){
     case 'goCreate':openCreate();break;
     case 'showPrompt':{S.showPrompt=true;re();break;}
     case 'closePrompt':{S.showPrompt=false;re();break;}
-    case 'copyPrompt':{const t=document.getElementById('aiPrompt');const txt=t?t.value:AI_PROMPT;
+    case 'copyPrompt':{const t=document.getElementById('aiPrompt');const txt=t?(t.value!==undefined?t.value:t.innerText):AI_PROMPT;
       const done=()=>{el.textContent='✓ Kopiert';setTimeout(()=>{if(el.isConnected)el.textContent='Prompt kopieren';},1800);};
-      if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(txt).then(done,()=>{t.select();document.execCommand('copy');done();});}
-      else{t.select();document.execCommand('copy');done();}
+      if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(txt).then(done,()=>{copyFallback(txt);done();});}
+      else{copyFallback(txt);done();}
       break;}
     case 'focusManual':{const h=document.getElementById('manualHead');h&&h.scrollIntoView({behavior:'smooth',block:'start'});setTimeout(()=>document.getElementById('nF')?.focus({preventScroll:true}),350);break;}
     case 'newSet':{if(!confirm(`Achtung: Titel, Anweisung und ${S.pairs.length===1?'die eine Aufgabe':'alle '+S.pairs.length+' Aufgaben'} in diesem Tandemli werden gelöscht.\n\nFalls du das Tandemli behalten willst: zuerst «Abbrechen» klicken und es unten mit «Tandemli speichern» sichern.\n\nWirklich alles löschen und neu beginnen?`))return;
